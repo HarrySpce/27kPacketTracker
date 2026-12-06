@@ -8,7 +8,7 @@ from datetime import datetime
 
 import pydivert
 
-apiKey = "32863bbb9d754efeb3c885f3d3e43682"		# d2 api key
+apiKey = "32863bbb9d754efeb3c885f3d3e43682"
 
 portFilter = ("udp and ((udp.SrcPort >= 27000 and udp.SrcPort <= 27220) or " "(udp.DstPort >= 27000 and udp.DstPort <= 27220))")
 
@@ -21,7 +21,7 @@ green = "\033[92m"
 red = "\033[91m"
 reset = "\033[0m"
 
-nameCache = {}	# stores ids to reduce api calls
+nameCache = {}
 
 def apiGet(apiPath):
     request = urllib.request.Request("https://www.bungie.net/Platform" + apiPath, headers={"X-API-Key": apiKey})
