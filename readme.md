@@ -1,6 +1,7 @@
+`terminal`
 ```
 pip install pydivert
-run as admin
+open 2700027220.py as admin
 ```
 
 ## looks for udp packets on ports 27000-27220 that contain "steamid:" or "str:"
@@ -11,7 +12,7 @@ unsure of an actual use for this as player id packets are only received when eit
 it seems like when your id goes out multiple times someone may be matchmaking into your instance<br>
 when matchmaking it shows potential players that may appear in your lobby<br>
 
-the same can be done using wireshark and entering the following capture and display filters:
+<b>the same scan can be done using wireshark and entering the following capture and display filters</b>
 
 ```
 udp portrange 27000-27220
